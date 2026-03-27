@@ -1,0 +1,5 @@
+{
+  "name": "Conway's Game of Life",
+  "description": "An interactive, responsive web version of Conway's Game of Life with custom grid dimensions, built-in patterns, and a Web Worker for performance.",
+  "requestFramePermissions": []
+}
